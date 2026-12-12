@@ -30,7 +30,7 @@ jobs:
                 "package-lock.json",
                 "*.config.*",
                 "tsconfig*.json",
-                ".node-version",
+                "mise.toml",
                 ".nvmrc",
                 ".npmrc",
                 ".github/workflows/**"

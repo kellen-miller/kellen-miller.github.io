@@ -4,7 +4,7 @@ A static personal site built with Astro. It presents six public projects, a gara
 
 ## Develop
 
-Use Node 24 and npm.
+Install [mise](https://mise.jdx.dev) and run `mise install` (Node 26, npm).
 
 ```sh
 npm ci
@@ -15,7 +15,7 @@ Published Markdown or MDX goes in `src/content/blog/`. Required frontmatter is `
 
 Project metadata lives in `src/data/projects.ts`. The saved GitHub activity snapshot is `src/data/projects.snapshot.json`. Normal `npm run build` fetches current public activity and falls back to that snapshot on failure. Update the snapshot only from a successful live collection; never replace it with partial data.
 
-Refresh the snapshot from a successful GitHub collection with Node 24. The script checks the result source before writing, so an incomplete fetch leaves the saved file alone. Set `GITHUB_TOKEN` in the shell environment if you need authenticated API limits; the script never prints it.
+Refresh the snapshot from a successful GitHub collection with the mise-pinned Node. The script checks the result source before writing, so an incomplete fetch leaves the saved file alone. Set `GITHUB_TOKEN` in the shell environment if you need authenticated API limits; the script never prints it.
 
 ```sh
 node --experimental-strip-types --input-type=module <<'NODE'
